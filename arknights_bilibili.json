@@ -2,8 +2,215 @@
   "version": 1,
   "display_name": "Arknights (CN Bilibili)",
   "biz": "arknights_bilibili",
-  "latest_version": "79.0.0",
+  "latest_version": "80.0.0",
   "game_versions": [
+    {
+      "metadata": {
+        "versioned_name": "Arknights 80.0.0 (CN Bilibili)",
+        "version": "80.0.0",
+        "download_mode": "DOWNLOAD_MODE_FILE",
+        "game_hash": "",
+        "index_file": "",
+        "res_list_url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/2/2/Windows/80.0.0_sb09HDzirMNDNcQN/files",
+        "diff_list_url": {
+          "game": "",
+          "en_us": "",
+          "zh_cn": "",
+          "ja_jp": "",
+          "ko_kr": ""
+        }
+      },
+      "assets": {
+        "game_icon": "https://cdn2.steamgriddb.com/icon_thumb/7298332f04ac004a0ca44cc69ecf6f6b.png",
+        "game_background": "https://hg-utils-public.hycdn.cn/hg-utils/prod/eppcsuwqpaueijqk/GzD1CpaWgmSq1wew/80/fb/80fb679ac034460848079563344b378b.png",
+        "game_live_background": "https://hg-utils-public.hycdn.cn/hg-utils/prod/eppcsuwqpaueijqk/GzD1CpaWgmSq1wew/a5/a1/a5a16ed2dc8ad10e1c755f9f4a457c7c.mp4"
+      },
+      "game": {
+        "full": [
+          {
+            "file_url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/2/2/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-bilibili.zip.001",
+            "compressed_size": "1073741824",
+            "decompressed_size": "1073741824",
+            "file_hash": "6f8fbe2b688e865a5168444448eef8d4",
+            "file_path": "",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/2/2/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-bilibili.zip.002",
+            "compressed_size": "1073741824",
+            "decompressed_size": "1073741824",
+            "file_hash": "1fb4fc1b077397faad5d7c7a8a32a130",
+            "file_path": "",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/2/2/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-bilibili.zip.003",
+            "compressed_size": "1073741824",
+            "decompressed_size": "1073741824",
+            "file_hash": "bfab573dfbf73f815f6694dee68e5167",
+            "file_path": "",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/2/2/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-bilibili.zip.004",
+            "compressed_size": "1073741824",
+            "decompressed_size": "1073741824",
+            "file_hash": "b0a8a4c683696a66b3dab1f089bb4a52",
+            "file_path": "",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/2/2/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-bilibili.zip.005",
+            "compressed_size": "1073741824",
+            "decompressed_size": "1073741824",
+            "file_hash": "ef7c5052c63d4ac864bda7bd576abfde",
+            "file_path": "",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/2/2/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-bilibili.zip.006",
+            "compressed_size": "1073741824",
+            "decompressed_size": "1073741824",
+            "file_hash": "77c94c343732b70a1a1df9d8dc991507",
+            "file_path": "",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/2/2/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-bilibili.zip.007",
+            "compressed_size": "1073741824",
+            "decompressed_size": "1073741824",
+            "file_hash": "6b0966cc5dd5b8f3ac2166d3e556b628",
+            "file_path": "",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/2/2/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-bilibili.zip.008",
+            "compressed_size": "1073741824",
+            "decompressed_size": "1073741824",
+            "file_hash": "d338e89a5135256afa498bfb17d409c9",
+            "file_path": "",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/2/2/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-bilibili.zip.009",
+            "compressed_size": "1073741824",
+            "decompressed_size": "1073741824",
+            "file_hash": "daf0cc20f8f9a01f4b150207a180a4eb",
+            "file_path": "",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/2/2/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-bilibili.zip.010",
+            "compressed_size": "1073741824",
+            "decompressed_size": "1073741824",
+            "file_hash": "4c4763d23935e5c614b0d0219ec759d2",
+            "file_path": "",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/2/2/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-bilibili.zip.011",
+            "compressed_size": "1073741824",
+            "decompressed_size": "1073741824",
+            "file_hash": "532195c595398f780d9137cd6ce833fb",
+            "file_path": "",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/2/2/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-bilibili.zip.012",
+            "compressed_size": "1073741824",
+            "decompressed_size": "1073741824",
+            "file_hash": "5d929689f0602605405e3fd09304fce7",
+            "file_path": "",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/2/2/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-bilibili.zip.013",
+            "compressed_size": "1073741824",
+            "decompressed_size": "1073741824",
+            "file_hash": "1194af18a1133b7b53b24306a0691dd9",
+            "file_path": "",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/2/2/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-bilibili.zip.014",
+            "compressed_size": "1073741824",
+            "decompressed_size": "1073741824",
+            "file_hash": "fb1d9b6e6eecede8a44ff114161f1552",
+            "file_path": "",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/2/2/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-bilibili.zip.015",
+            "compressed_size": "1073741824",
+            "decompressed_size": "1073741824",
+            "file_hash": "a8d5acb752b0d8fbd642d915c125e598",
+            "file_path": "",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/2/2/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-bilibili.zip.016",
+            "compressed_size": "1073741824",
+            "decompressed_size": "1073741824",
+            "file_hash": "df21faedec5c0c741de3e9bc18c772d0",
+            "file_path": "",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/2/2/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-bilibili.zip.017",
+            "compressed_size": "1073741824",
+            "decompressed_size": "1073741824",
+            "file_hash": "b0293e5be6ef04f4fee0aa090f2418d3",
+            "file_path": "",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/2/2/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-bilibili.zip.018",
+            "compressed_size": "1073741824",
+            "decompressed_size": "1073741824",
+            "file_hash": "82b5a0a26178d53f859d4bff9cfd4b87",
+            "file_path": "",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/2/2/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-bilibili.zip.019",
+            "compressed_size": "1073741824",
+            "decompressed_size": "1073741824",
+            "file_hash": "939ab7f4a953e04949d7d2eee8e56223",
+            "file_path": "",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/2/2/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-bilibili.zip.020",
+            "compressed_size": "1073741824",
+            "decompressed_size": "1073741824",
+            "file_hash": "8a9a54afb81e6a40993e33fe65e8448b",
+            "file_path": "",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/2/2/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-bilibili.zip.021",
+            "compressed_size": "1073741824",
+            "decompressed_size": "1073741824",
+            "file_hash": "59da25e8216412ffc5b107c943c63da6",
+            "file_path": "",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/2/2/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-bilibili.zip.022",
+            "compressed_size": "212258998",
+            "decompressed_size": "212258998",
+            "file_hash": "e47df2690e8bf5b0b9fbc267eba64e5f",
+            "file_path": "",
+            "region_code": ""
+          }
+        ],
+        "diff": []
+      },
+      "audio": {
+        "full": [],
+        "diff": []
+      }
+    },
     {
       "metadata": {
         "versioned_name": "Arknights 79.0.0 (CN Bilibili)",
@@ -213,8 +420,8 @@
   },
   "assets": {
     "game_icon": "https://cdn2.steamgriddb.com/icon_thumb/7298332f04ac004a0ca44cc69ecf6f6b.png",
-    "game_background": "https://hg-utils-public.hycdn.cn/hg-utils/prod/eppcsuwqpaueijqk/GzD1CpaWgmSq1wew/d9/ee/d9ee5d72874140cc2a3b0c3d5a3ffb52.png",
-    "game_live_background": ""
+    "game_background": "https://hg-utils-public.hycdn.cn/hg-utils/prod/eppcsuwqpaueijqk/GzD1CpaWgmSq1wew/80/fb/80fb679ac034460848079563344b378b.png",
+    "game_live_background": "https://hg-utils-public.hycdn.cn/hg-utils/prod/eppcsuwqpaueijqk/GzD1CpaWgmSq1wew/a5/a1/a5a16ed2dc8ad10e1c755f9f4a457c7c.mp4"
   },
   "telemetry_hosts": [],
   "extra": {

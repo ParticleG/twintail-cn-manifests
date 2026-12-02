@@ -2,8 +2,215 @@
   "version": 1,
   "display_name": "Arknights (CN Official)",
   "biz": "arknights_cn",
-  "latest_version": "79.0.0",
+  "latest_version": "80.0.0",
   "game_versions": [
+    {
+      "metadata": {
+        "versioned_name": "Arknights 80.0.0 (CN Official)",
+        "version": "80.0.0",
+        "download_mode": "DOWNLOAD_MODE_FILE",
+        "game_hash": "",
+        "index_file": "",
+        "res_list_url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/1/1/Windows/80.0.0_sb09HDzirMNDNcQN/files",
+        "diff_list_url": {
+          "game": "",
+          "en_us": "",
+          "zh_cn": "",
+          "ja_jp": "",
+          "ko_kr": ""
+        }
+      },
+      "assets": {
+        "game_icon": "https://cdn2.steamgriddb.com/icon_thumb/7298332f04ac004a0ca44cc69ecf6f6b.png",
+        "game_background": "https://hg-utils-public.hycdn.cn/hg-utils/prod/eppcsuwqpaueijqk/GzD1CpaWgmSq1wew/f8/e3/f8e33fe0ab58021ddb93dff18c0dd923.png",
+        "game_live_background": "https://hg-utils-public.hycdn.cn/hg-utils/prod/eppcsuwqpaueijqk/GzD1CpaWgmSq1wew/cb/31/cb31af9ebfcfcc50f59db08b5d9d13e2.mp4"
+      },
+      "game": {
+        "full": [
+          {
+            "file_url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/1/1/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-HG.zip.001",
+            "compressed_size": "1073741824",
+            "decompressed_size": "1073741824",
+            "file_hash": "3c37edc8eca4f89865211679add7ca3e",
+            "file_path": "",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/1/1/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-HG.zip.002",
+            "compressed_size": "1073741824",
+            "decompressed_size": "1073741824",
+            "file_hash": "40dc08222558466ee3a58154ba2f410c",
+            "file_path": "",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/1/1/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-HG.zip.003",
+            "compressed_size": "1073741824",
+            "decompressed_size": "1073741824",
+            "file_hash": "e4bfe1cd61f3a98be6789056f96815f9",
+            "file_path": "",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/1/1/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-HG.zip.004",
+            "compressed_size": "1073741824",
+            "decompressed_size": "1073741824",
+            "file_hash": "a53c0703399b6d3023c7ff6f9ec728f4",
+            "file_path": "",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/1/1/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-HG.zip.005",
+            "compressed_size": "1073741824",
+            "decompressed_size": "1073741824",
+            "file_hash": "56864988f5f3d563441ca43f6ec21583",
+            "file_path": "",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/1/1/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-HG.zip.006",
+            "compressed_size": "1073741824",
+            "decompressed_size": "1073741824",
+            "file_hash": "01781b1639dbf7ea5f9b4f72e80d72c7",
+            "file_path": "",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/1/1/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-HG.zip.007",
+            "compressed_size": "1073741824",
+            "decompressed_size": "1073741824",
+            "file_hash": "be3c086654bde4ca4252d54559f17041",
+            "file_path": "",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/1/1/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-HG.zip.008",
+            "compressed_size": "1073741824",
+            "decompressed_size": "1073741824",
+            "file_hash": "b959aee5a574ec26c27a2821204ff52c",
+            "file_path": "",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/1/1/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-HG.zip.009",
+            "compressed_size": "1073741824",
+            "decompressed_size": "1073741824",
+            "file_hash": "33c673835a19871e29e4f88f4e343d25",
+            "file_path": "",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/1/1/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-HG.zip.010",
+            "compressed_size": "1073741824",
+            "decompressed_size": "1073741824",
+            "file_hash": "bbda56de0ed64cf5622fc71fa315a71a",
+            "file_path": "",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/1/1/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-HG.zip.011",
+            "compressed_size": "1073741824",
+            "decompressed_size": "1073741824",
+            "file_hash": "ff8cbeb94f28e4c98538ffcbd73b8558",
+            "file_path": "",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/1/1/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-HG.zip.012",
+            "compressed_size": "1073741824",
+            "decompressed_size": "1073741824",
+            "file_hash": "df831656184faa635f51c6344f204401",
+            "file_path": "",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/1/1/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-HG.zip.013",
+            "compressed_size": "1073741824",
+            "decompressed_size": "1073741824",
+            "file_hash": "26b0bf88a706e38d0adea46217c4d160",
+            "file_path": "",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/1/1/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-HG.zip.014",
+            "compressed_size": "1073741824",
+            "decompressed_size": "1073741824",
+            "file_hash": "91feed611efde654870998e4a850a704",
+            "file_path": "",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/1/1/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-HG.zip.015",
+            "compressed_size": "1073741824",
+            "decompressed_size": "1073741824",
+            "file_hash": "ae5c2ec473c5f6728d682bebf393b60d",
+            "file_path": "",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/1/1/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-HG.zip.016",
+            "compressed_size": "1073741824",
+            "decompressed_size": "1073741824",
+            "file_hash": "45ef0f9a1c8c630b63cf57c907d1a4ea",
+            "file_path": "",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/1/1/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-HG.zip.017",
+            "compressed_size": "1073741824",
+            "decompressed_size": "1073741824",
+            "file_hash": "8e58caf61dc03935c6afe477313d8935",
+            "file_path": "",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/1/1/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-HG.zip.018",
+            "compressed_size": "1073741824",
+            "decompressed_size": "1073741824",
+            "file_hash": "4e8d36a6510a5f9d713c5b92b3dfda08",
+            "file_path": "",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/1/1/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-HG.zip.019",
+            "compressed_size": "1073741824",
+            "decompressed_size": "1073741824",
+            "file_hash": "3c6dc94a7665748b1983671b0ddca581",
+            "file_path": "",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/1/1/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-HG.zip.020",
+            "compressed_size": "1073741824",
+            "decompressed_size": "1073741824",
+            "file_hash": "2b9e146e65fdcb69d75c96502c70abef",
+            "file_path": "",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/1/1/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-HG.zip.021",
+            "compressed_size": "1073741824",
+            "decompressed_size": "1073741824",
+            "file_hash": "294cf60cd44610399b35351d49607fae",
+            "file_path": "",
+            "region_code": ""
+          },
+          {
+            "file_url": "https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/update/1/1/Windows/80.0.0_sb09HDzirMNDNcQN/packs/production_080-80.0.0-edcf0558723-56-HG.zip.022",
+            "compressed_size": "132984764",
+            "decompressed_size": "132984764",
+            "file_hash": "7006a17b8625360d81643bbb3797414a",
+            "file_path": "",
+            "region_code": ""
+          }
+        ],
+        "diff": []
+      },
+      "audio": {
+        "full": [],
+        "diff": []
+      }
+    },
     {
       "metadata": {
         "versioned_name": "Arknights 79.0.0 (CN Official)",
@@ -213,8 +420,8 @@
   },
   "assets": {
     "game_icon": "https://cdn2.steamgriddb.com/icon_thumb/7298332f04ac004a0ca44cc69ecf6f6b.png",
-    "game_background": "https://hg-utils-public.hycdn.cn/hg-utils/prod/eppcsuwqpaueijqk/GzD1CpaWgmSq1wew/53/a2/53a2be88a3371a1473ecd41e89fb0ad5.png",
-    "game_live_background": ""
+    "game_background": "https://hg-utils-public.hycdn.cn/hg-utils/prod/eppcsuwqpaueijqk/GzD1CpaWgmSq1wew/f8/e3/f8e33fe0ab58021ddb93dff18c0dd923.png",
+    "game_live_background": "https://hg-utils-public.hycdn.cn/hg-utils/prod/eppcsuwqpaueijqk/GzD1CpaWgmSq1wew/cb/31/cb31af9ebfcfcc50f59db08b5d9d13e2.mp4"
   },
   "telemetry_hosts": [],
   "extra": {
